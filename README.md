@@ -4,8 +4,8 @@ A Computer Vision project that combines image processing, segmentation, feature 
 
 **Course:** Computer Vision | **University:** Sanskriti University
 **Developed by:** Nitin Sharma
-**Group members:** _(add names and enrollment numbers)_
-**Guide / Faculty:** _(add name)_
+
+
 
 ---
 
